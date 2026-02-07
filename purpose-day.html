@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Purpose Day 💖</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #ff4e8a, #ff9a9e);
+        font-family: 'Segoe UI', sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+        color: white;
+        text-align: center;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+
+    .buttons {
+        position: relative;
+        height: 150px;
+    }
+
+    button {
+        padding: 15px 30px;
+        font-size: 1.1rem;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    #yesBtn {
+        background: #fff;
+        color: #ff4e8a;
+        font-weight: bold;
+    }
+
+    #noBtn {
+        background: #ff2f6d;
+        color: white;
+        position: absolute;
+        left: 60%;
+        top: 50%;
+    }
+
+    .love-screen {
+        display: none;
+        animation: fadeIn 1s ease-in-out;
+    }
+
+    .emojis {
+        font-size: 3rem;
+        margin: 20px 0;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: scale(0.8); }
+        to { opacity: 1; transform: scale(1); }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container" id="proposal">
+    <h1>Happy Purpose Day 💘</h1>
+    <p>
+        Sana ❤️<br><br>
+        From the moment you came into my life,<br>
+        everything feels more beautiful.<br><br>
+        Will you be mine forever?
+    </p>
+
+    <div class="buttons">
+        <button id="yesBtn" onclick="showLove()">YES 💖</button>
+        <button id="noBtn" onmouseover="moveNo()">NO 🙈</button>
+    </div>
+
+    <p style="margin-top:30px;">— Yours, Zayn</p>
+</div>
+
+<div class="container love-screen" id="love">
+    <h1>I Knew It 😘</h1>
+    <div class="emojis">💋🤗💞💍</div>
+    <p>
+        You just made me the happiest person alive ❤️<br><br>
+        I promise to love you, respect you,<br>
+        and annoy you forever 😄<br><br>
+        Happy Purpose Day, Sana 💖
+    </p>
+</div>
+
+<script>
+    function moveNo() {
+        const noBtn = document.getElementById("noBtn");
+        const x = Math.random() * 200 - 100;
+        const y = Math.random() * 200 - 100;
+        noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+
+    function showLove() {
+        document.getElementById("proposal").style.display = "none";
+        document.getElementById("love").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
